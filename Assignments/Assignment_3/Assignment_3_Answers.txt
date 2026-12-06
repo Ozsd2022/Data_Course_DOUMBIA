@@ -1,0 +1,22 @@
+# YOUR REMAINING HOMEWORK ASSIGNMENT
+
+# 1. Select even-numbered rows
+even_iris <- iris[seq(2, 150, 2), ]
+head(even_iris)
+
+# 2. Convert every column to character
+iris_chr <- iris
+iris_chr[] <- lapply(iris_chr, as.character)
+str(iris_chr)
+
+# 3. Calculate sepal area
+Sepal.Area <- iris$Sepal.Length * iris$Sepal.Width
+
+# 4. Add Sepal.Area to the data frame
+iris$Sepal.Area <- Sepal.Area
+
+# 5. Select rows with sepal area greater than 20
+big_area_iris <- subset(iris, Sepal.Area > 20)
+head(big_area_iris)
+
+# 6. Upload completed answers to Canvas
